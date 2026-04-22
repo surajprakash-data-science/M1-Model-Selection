@@ -1,4 +1,4 @@
-# M1 Model Selectoin.
+# M1 Model Selection.
 
 ## Project Overview
 
